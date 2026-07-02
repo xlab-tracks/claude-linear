@@ -1,6 +1,6 @@
 # M6 — Low-stakes / diffuse control
 
-**Pair:** TBD (Arya) · **Linear project:** M6 (created in restart; id to fill) · **Provisional target:** Jul 17
+**Pair:** TBD (Arya) · **Linear project:** M6 (id `1e0a1f84-6a4c-434c-9134-d5dcecdc36f1`) · **Provisional target:** Jul 17
 
 ## Scope
 

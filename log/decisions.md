@@ -41,5 +41,17 @@ or advisor input; link the source (meeting notes, doc) where one exists.
 - Meru (technical) not indexed yet; Zack Rudolph + Madeleine Hoffman = observers.
 - Site-integration ownership TBD.
 
+## 2026-07-02 — Linear restart executed (Phases 1–2)
+
+- Repo bootstrapped and pushed (`7c76edc`); this commit fills post-restart Linear IDs.
+- Linear end state verified: Control Track initiative → exactly M1–M8 projects
+  (M1/M2/M4 → Jul 12, M3 → Jul 8, M5/M6 → Jul 17, M7/M8 → Jul 19); Evals Track
+  initiative created (target Aug 16; Planning + Outreach skeleton projects); Meta
+  Track retargeted Aug 22, paused note, Planning + Outreach skeletons; Gov
+  "Planning, Pedagogy, and Framework" detached from Meta; Verification untouched,
+  zero projects; 7 workspace labels created.
+- No issues were created or modified in this phase (Phase 3/4 pending Arya's
+  checkpoint OK).
+
 ---
 *Last updated: 2026-07-02 · session bootstrap (Arya's instance)*
