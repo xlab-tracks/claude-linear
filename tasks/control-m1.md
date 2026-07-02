@@ -22,9 +22,18 @@ control.
 - 2026-07-02 — Fully-interactive pivot (see `log/decisions.md`): M1 script gets a
   prose revision; case-against-control moves M1 → M2; M1 needs site implementation.
 
-## Linear issue IDs
+## Linear issue IDs (created 2026-07-02)
 
-To be filled by Phase 4.
+| Issue | What | DRI · due (provisional) |
+|---|---|---|
+| TEC-97 | Script — prose revision | Coby · Jul 8 |
+| TEC-108 | Video — record (blocked by TEC-97) | Coby · Jul 12 |
+| TEC-6 | Demo — spec to Claude | Done |
+| TEC-7 | Demo — working (In Progress at creation) | Arya · Jul 10 |
+| TEC-98 | Implement module on platform (interactive) | TBD (Arya) · Jul 12 |
+| TEC-109 | Walkthrough / QA (blocked by TEC-98) | TBD (Arya) · Jul 12 |
+
+Prior work closed 2026-07-02: TEC-1/3/11 (script v1), TEC-2/4/5 (TM I–III exercises).
 
 ## Links
 

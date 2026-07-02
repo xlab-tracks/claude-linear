@@ -7,7 +7,9 @@
 High-stakes / concentrated control: incrimination, rogue deployment; 200-min research
 survey.
 
-Template tasks only; not contextualized yet.
+Template issues stamped 2026-07-02 (13 base + 3 video-script subs; review gates
+pre-assigned to Arya; no DRIs/dates yet). Contextualization happens when the pair
+picks it up in morning planning.
 
 ---
 *Last updated: 2026-07-02 · session bootstrap (Arya's instance)*

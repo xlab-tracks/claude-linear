@@ -53,5 +53,18 @@ or advisor input; link the source (meeting notes, doc) where one exists.
 - No issues were created or modified in this phase (Phase 3/4 pending Arya's
   checkpoint OK).
 
+## 2026-07-02 — Board populated (Phases 3–4)
+
+- M4–M8: standard template stamped — 15 milestones, 80 issues (TEC-16…95), review
+  gates pre-assigned to Arya, blocked-by relations native in Linear.
+- Skeletons: TEC-96 (scope the Evals track, due Jul 19, owner TBD), GOV-9 (Meta scope,
+  paused).
+- M1–M3 contextualized: 21 new issues (TEC-97…119) with provisional DRIs/dates;
+  TEC-2/4/5/6 closed as done; TEC-7 → "M1 · Demo — working" (In Progress); TEC-8 →
+  "M2 · Readings — attach & finalize"; TEC-12 → "M3 · Taxonomy of control levers".
+- TEC-10 canceled as descoped (w/ TEC-9) — pending Arya confirm.
+- Protocol reaffirmed by Arya: after each discussion, more issues get created — the
+  template is the floor, not the ceiling.
+
 ---
 *Last updated: 2026-07-02 · session bootstrap (Arya's instance)*

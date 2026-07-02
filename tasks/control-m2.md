@@ -21,9 +21,20 @@ who does control in practice. Receives the case-against-control content from M1
 - 2026-07-02 — Fully-interactive pivot (see `log/decisions.md`): M2 receives
   case-against-control from M1; M2 needs site implementation.
 
-## Linear issue IDs
+## Linear issue IDs (created 2026-07-02)
 
-To be filled by Phase 4.
+| Issue | What | DRI · due (provisional) |
+|---|---|---|
+| TEC-99 | Prose — final edit pass | Kaustubh · Jul 8 |
+| TEC-8 | Readings — attach & finalize (kept its reading list) | Kaustubh · Jul 8 |
+| TEC-100 | Exercises — complete set w/ enablement mapping | Anish · Jul 10 |
+| TEC-101 | Video — script (subs: TEC-112/113/114) | Anish · Jul 10 |
+| TEC-110 | Video — record (blocked by TEC-101) | Kaustubh · Jul 12 |
+| TEC-102 | Implement module on platform (interactive) | TBD (Arya) · Jul 12 |
+| TEC-111 | Walkthrough / QA (blocked by TEC-102) | TBD (Arya) · Jul 12 |
+
+TEC-10 (LW post on seekers) canceled 2026-07-02 as descoped w/ TEC-9 — pending Arya
+confirm.
 
 ## Links
 

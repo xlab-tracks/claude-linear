@@ -19,9 +19,18 @@ exercises, like M1.
 - 2026-07-02 — Fully-interactive pivot applies from the start of M3 development
   (see `log/decisions.md`).
 
-## Linear issue IDs
+## Linear issue IDs (created 2026-07-02)
 
-To be filled by Phase 4.
+| Issue | What | DRI · due (provisional) |
+|---|---|---|
+| TEC-103 | Content — reading walkthrough per finer outline | Coby · Jul 7 |
+| TEC-12 | Taxonomy of control levers — finalize | Coby · Jul 7 |
+| TEC-104 | Video — script (subs: TEC-116/117/118) | Arya · Jul 7 |
+| TEC-115 | Video — record (blocked by TEC-104) | Arya · Jul 8 |
+| TEC-105 | Demos — spec & build (per-demo sub-issue pairs as chosen) | Arya · Jul 8 |
+| TEC-106 | Exercises — per section w/ enablement mapping | Coby · Jul 8 |
+| TEC-107 | Implement module on platform (interactive) | TBD (Arya) · Jul 8 |
+| TEC-119 | Walkthrough / QA (blocked by TEC-107) | TBD (Arya) · Jul 8 |
 
 ## Links
 
