@@ -35,6 +35,28 @@ control.
 
 Prior work closed 2026-07-02: TEC-1/3/11 (script v1), TEC-2/4/5 (TM I–III exercises).
 
+## Make readings interactive (created 2026-07-05)
+
+Parent TEC-120 (`M1 · Make readings interactive`, DRI Coby · due Jul 6, milestone
+Content Production, label `readings`). One sub-issue per reading in TM I–III — each =
+intersperse inline exercises / discussion prompts / demo hooks through the reading. All
+due Jul 6, label `readings`, Content Production milestone.
+
+| Issue | Reading | Section | DRI |
+|---|---|---|---|
+| TEC-121 | The case for ensuring powerful AIs are controlled | TM I | Arya |
+| TEC-122 | Original control paper (AI Control, 2312.06942) | TM I | Coby |
+| TEC-123 | Prioritizing threats for AI control (Greenblatt) | TM II | Coby |
+| TEC-124 | Planning for Extreme AI Risks (Clymer) | TM II | Coby |
+| TEC-125 | Ten people on the inside (Shlegeris) | TM II | Coby |
+| TEC-126 | Catching AIs red-handed | TM III | Arya |
+| TEC-127 | Efficient tradeoffs & the safety–usefulness tradeoff model | TM III | Coby |
+
+Readings sourced from the M1 planning doc TM I–III sections. The interactive-conversion
+design for "The case for control" (control property, control-eval red/blue sim, catching
+red-handed, scrutability, trusted/untrusted taxonomy) is sketched in that doc's
+"The case for Control" section.
+
 ## Links
 
 - Planning doc: https://docs.google.com/document/d/1UCcp3yfXaDssZeagm56bkvL6bMX-Pa_2gFKoMqsKP6w
@@ -44,10 +66,6 @@ Prior work closed 2026-07-02: TEC-1/3/11 (script v1), TEC-2/4/5 (TM I–III exer
 
 ## Open questions
 
-- How far should the expanded case-for-control mapping go in the revised script?
-  (Arya)
-- Scope of M1's interactive re-conversion for site integration — and who owns site
-  integration overall (TBD (Arya), "later").
-
+- Whether to have a case against control section in the video, and if not, then what other threat-modelling content should we be including?
 ---
-*Last updated: 2026-07-02 · session bootstrap (Arya's instance)*
+*Last updated: 2026-07-05 · added "Make readings interactive" TEC-120..127 (Arya's instance)*
